@@ -1,0 +1,8 @@
+fastapi>=0.115
+uvicorn[standard]>=0.32
+xgboost>=2.1
+scikit-learn>=1.5
+mlflow>=2.17
+pandas>=2.2
+joblib>=1.4
+pydantic>=2.9
